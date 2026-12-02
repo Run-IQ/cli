@@ -83,9 +83,12 @@ The machine session takes over a piece of work after two audit rounds without a 
 
 The machine session writes the normative task specifications. A lane reports an unclear or incorrect requirement and waits for a ruling; it does not silently reinterpret the specification.
 
-### DECISION: this setup job has no base branch yet, 2 December 2026
+### Resume, 2 December 2026
 
-For CLI Job 9, do not create `refonte/phase-2` and do not open a pull request. Create `cloud/claude-md-cli` from `origin/master` at `da1b4ca` and push that branch only. The owner will confirm the future base branch separately.
+The pause ended. Re-arm the watch on #1 and PRs, reread the prior rules,
+decisions and lessons, poll every 20 minutes, and preserve the owner's quota by
+keeping the loop economical. Jobs 2 to 4 assigned mcp-server to lane C. The
+machine session writes the normative specs for later tasks.
 
 ## 6. Lessons from audits
 
